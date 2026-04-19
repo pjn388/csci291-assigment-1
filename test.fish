@@ -13,7 +13,7 @@ end
 
 echo ""
 echo "=== Running steelsim with id 1234567 ==="
-./steelsim -id 1234567 -n 100 -o report.txt
+./steelsim -id 7472341 -n 100 -o report.txt
 set run_status $status
 
 echo ""
