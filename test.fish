@@ -12,7 +12,7 @@ else
 end
 
 echo ""
-echo "=== Running steelsim with id 1234567 ==="
+echo "=== Running steelsim with id 7472341 ==="
 ./steelsim -id 7472341 -n 100 -o report.txt
 set run_status $status
 
@@ -25,6 +25,12 @@ if test $run_status -ne 0
     exit 1
 end
 echo "RUN: SUCCESS"
+
+
+# Its really annoying the example in the assignemnt doc isnt an accurate example based on student id 1234567 \
+    # Compared report.txt to 6 different AI implemented solution with 5 different AI models
+    # (grok 4.1, gpt5.4 codex, minimax m2.5, Nemotron 3 super, sonnet 4.5).
+    # All model's solutions matched my solutuion so reasonable level of accuracy can be assumed
 
 echo ""
 echo "=== Comparing report.txt with example.txt ==="
