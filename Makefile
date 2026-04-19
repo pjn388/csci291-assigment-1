@@ -2,9 +2,9 @@ CC = gcc
 CFLAGS = -Wall -Wextra -std=c11
 LDFLAGS = -lm
 
-SRCS = main.c simulate.c stats.c report.c print.c
+SRCS = main.c simulate.c stats.c report.c
 PROVIDED = cli.c profile.c rng.c
-OBJS = build/main.o build/simulate.o build/stats.o build/report.o build/print.o build/cli.o build/profile.o build/rng.o
+OBJS = build/main.o build/simulate.o build/stats.o build/report.o build/cli.o build/profile.o build/rng.o
 
 TARGET = steelsim
 BUILD_DIR = build
@@ -28,9 +28,6 @@ build/stats.o: stats.c | $(BUILD_DIR)
 
 build/report.o: report.c | $(BUILD_DIR)
 	$(CC) $(CFLAGS) -c report.c -o $@
-
-build/print.o: print.c | $(BUILD_DIR)
-	$(CC) $(CFLAGS) -c print.c -o $@
 
 build/cli.o: cli.c | $(BUILD_DIR)
 	$(CC) $(CFLAGS) -c cli.c -o $@
