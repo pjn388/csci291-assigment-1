@@ -34,10 +34,10 @@ int main(int argc, char *argv[]) {
     Item items[args.num_items];
 
     double specs[args.num_items];
-    double count_rod = 0;
-    double count_sheet = 0;
-    double defect_rod = 0;
-    double defect_sheet = 0;
+    int count_rod = 0;
+    int count_sheet = 0;
+    int defect_rod = 0;
+    int defect_sheet = 0;
 
     for (int i = 0; i < args.num_items; i++) {
 
@@ -48,18 +48,18 @@ int main(int argc, char *argv[]) {
 
         specs[i] = items[i].spec;
 
-        // item and defect counting
-        if (items[i].type == ROD) {
+         // item and defect counting
+         if (items[i].type == ROD) {
             count_rod ++;
-            if (items[i].defect > 0) {
+             if (items[i].defect > 0) {
                 defect_rod ++;
-            }
-        } else {
+             }
+         } else {
             count_sheet ++;
-            if (items[i].defect > 0) {
+             if (items[i].defect > 0) {
                 defect_sheet ++;
-            }
-        }
+             }
+         }
     }
 
     // Compute statistics
@@ -82,6 +82,4 @@ int main(int argc, char *argv[]) {
 
 
 
-// if i make this program into a quine the stdout will be the source and stdout is explictly not assessed thus making the assessment would be marking the stdout. Thus making the marking of this assignment an impossible task due due to proof by paradox. Is the joke worth the effort.
-// Could also make the program be an ai agent (the code itself calling to ai is not against the AI usage policy) and task the ai with finding the reference code used for assessment of the assignment then simply call that to generate the output.
-// Also I doubt the prof will be reviewing the code of every student and simply just run it (I would hope in a sandbox). Does this mean i can generate desired results and start a second seperate proccess thread that just mines crypo using the profs compute? 
+ 

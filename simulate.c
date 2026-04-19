@@ -24,17 +24,17 @@ Item generate_item(int id, const StudentProfile *profile) {
     // I dont like that we can't do defect checks here as we have to split the rng calls. This is completely unessasary abstraction.
 
     return item;
-
 }
 
 int check_defect(Item *item, const StudentProfile *profile) {
     int defect = NO_DEFECT; // set default defect state
 
-
+    // Check for dimensional defect
     if (fabs(item->spec - round(item->spec)) > profile->tolerance) {
-        defect = DIMENSIONAL_DEFECT;
+        defect += DIMENSIONAL_DEFECT;
     }
 
+    // Check for random defect
     if (rng_uniform01() < profile->defect_prob) {
         // Not extensible to other defects with changing enum def. But writing this comment took more time than a fix would take. This is a hidden fizz-buzz variable assignment problem but i can sidestep cos math go brrr
         defect += DIMENSIONAL_DEFECT;

@@ -24,7 +24,7 @@ double compute_stddev(const double arr[], int n, double mean) {
     variance = variance/(n-1);
     // variance = variance/n;
 
-    return sqrtl(variance);
+    return sqrt(variance);
     // return pow(variance, 0.5);
 
 }
