@@ -37,7 +37,7 @@ void generate_profile(const char *student_id, StudentProfile *profile) {
 
     profile->seed = (unsigned int)(base | 1u);
     profile->defect_prob = map_to_range(h2, 0.04, 0.12);
-    profile->tolerance = map_to_range(h3, 0.42, 0.45);
+    profile->tolerance = map_to_range(h3, 0.03, 0.08); // Check what version of this line we are expected to use instructions have 
     profile->min_spec = map_to_range(h4, 5.0, 12.0);
     span = map_to_range(h5, 8.0, 18.0);
     profile->max_spec = profile->min_spec + span;
